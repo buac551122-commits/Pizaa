@@ -1,0 +1,8 @@
+{
+  "name": "Pizza Vibes",
+  "description": "Pizza Vibes — Reload Feelings. Freshly prepared pizzas, juicy burgers, crispy fries, wraps, and wings in Johar Town, Lahore, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
